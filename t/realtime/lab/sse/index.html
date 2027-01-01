@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
+    <script>
+      // Legacy hash routes redirect to the static directory URL; regular anchors stay intact.
+      (function () {
+        function migrateHashRoute() {
+          if (!location.hash.startsWith('#/')) return;
+          var destination = new URL(location.hash.slice(1), location.origin);
+          if (destination.origin !== location.origin) return;
+          var path = destination.pathname.replace(/\/+$/, '') || '/';
+          var aliases = { '/inspect': '/topics/scenarios', '/lab': '/t/realtime/lab/picker', '/ledger': '/topics' };
+          if (Object.prototype.hasOwnProperty.call(aliases, path)) path = aliases[path];
+          var query = new URLSearchParams(location.search);
+          destination.searchParams.forEach(function (value, key) { query.set(key, value); });
+          location.replace(path + (path === '/' ? '' : '/') + (query.size ? '?' + query.toString() : '') + destination.hash);
+        }
+        migrateHashRoute();
+        window.addEventListener('hashchange', migrateHashRoute);
+      })();
+    </script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3ecf7018-306e-4665-8631-f0cf5d23dd91"></script>
+    <script type="module" crossorigin src="/assets/index-BObjhvxm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-71iI66TL.css">
+      <title data-seo>SSE reconnect lab | Build with Tayel</title>
+    <meta data-seo name="description" content="Simulate a dropped Server-Sent Events connection, heartbeat detection, exponential retry backoff and replay using Last-Event-ID.">
+    <link data-seo rel="canonical" href="https://build-with-tayel.github.io/t/realtime/lab/sse/">
+    <meta data-seo property="og:title" content="SSE reconnect lab | Build with Tayel">
+    <meta data-seo property="og:description" content="Simulate a dropped Server-Sent Events connection, heartbeat detection, exponential retry backoff and replay using Last-Event-ID.">
+    <meta data-seo property="og:type" content="article">
+    <meta data-seo property="og:url" content="https://build-with-tayel.github.io/t/realtime/lab/sse/">
+    <meta data-seo property="og:site_name" content="Build with Tayel">
+    <meta data-seo property="og:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo property="og:image:type" content="image/png">
+    <meta data-seo property="og:image:width" content="1200">
+    <meta data-seo property="og:image:height" content="630">
+    <meta data-seo property="og:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <meta data-seo name="twitter:card" content="summary_large_image">
+    <meta data-seo name="twitter:title" content="SSE reconnect lab | Build with Tayel">
+    <meta data-seo name="twitter:description" content="Simulate a dropped Server-Sent Events connection, heartbeat detection, exponential retry backoff and replay using Last-Event-ID.">
+    <meta data-seo name="twitter:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo name="twitter:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <script data-seo type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://build-with-tayel.github.io/#organization","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","logo":"https://build-with-tayel.github.io/favicon.svg","sameAs":["https://github.com/build-with-tayel","https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"]},{"@type":"Person","@id":"https://build-with-tayel.github.io/#person","name":"Ahmed Tayel","jobTitle":"Product Engineer · Technical Lead · Solution Architect","url":"https://build-with-tayel.github.io/#about","image":"https://build-with-tayel.github.io/profile/atayel-avatar.png","sameAs":["https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"],"affiliation":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebSite","@id":"https://build-with-tayel.github.io/#website","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","inLanguage":"en","publisher":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebPage","@id":"https://build-with-tayel.github.io/t/realtime/lab/sse/#webpage","name":"SSE reconnect lab","description":"Simulate a dropped Server-Sent Events connection, heartbeat detection, exponential retry backoff and replay using Last-Event-ID.","url":"https://build-with-tayel.github.io/t/realtime/lab/sse/","isPartOf":{"@id":"https://build-with-tayel.github.io/#website"},"inLanguage":"en","mainEntity":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/sse/#resource"},"breadcrumb":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/sse/#breadcrumb"}},{"@id":"https://build-with-tayel.github.io/t/realtime/lab/sse/#resource","name":"SSE reconnect lab","description":"Simulate a dropped Server-Sent Events connection, heartbeat detection, exponential retry backoff and replay using Last-Event-ID.","url":"https://build-with-tayel.github.io/t/realtime/lab/sse/","inLanguage":"en","author":{"@id":"https://build-with-tayel.github.io/#person"},"publisher":{"@id":"https://build-with-tayel.github.io/#organization"},"mainEntityOfPage":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/sse/#webpage"},"@type":"LearningResource","learningResourceType":"Interactive lab","isPartOf":{"@id":"https://build-with-tayel.github.io/t/realtime/#resource"}},{"@type":"BreadcrumbList","@id":"https://build-with-tayel.github.io/t/realtime/lab/sse/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://build-with-tayel.github.io/"},{"@type":"ListItem","position":2,"name":"Topics","item":"https://build-with-tayel.github.io/topics/"},{"@type":"ListItem","position":3,"name":"Real-time from server to client","item":"https://build-with-tayel.github.io/t/realtime/"},{"@type":"ListItem","position":4,"name":"SSE reconnect lab","item":"https://build-with-tayel.github.io/t/realtime/lab/sse/"}]}]}</script>
+  </head>
+  <body>
+    <div id="root" data-route="/t/realtime/lab/sse/"><div class="paper"><header class="masthead"><a class="mark" href="/" aria-label="Build with Tayel — Home">T<span class="mark-dot">.</span></a><nav class="mono"><a href="/topics/">Topics</a><button type="button" class="quick-trigger" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="Meta+K Control+K"><span>Quick actions</span><kbd>Ctrl K</kbd></button></nav></header><main><section class="section"><p class="mono dim"><a href="/topics/">Topics</a> / <a href="/t/realtime/">realtime</a> / lab <!-- -->04</p><h1 class="page-heading">SSE reconnect</h1><p class="lede">Heartbeats, exponential backoff and Last-Event-ID replay.</p><div class="intro"><div><h2 class="mono dim">What this shows</h2><p class="intro-what">Server-Sent Events keep one HTTP response open and stream events down it. Links do drop, so the client notices, reconnects with a growing wait, and asks to resume from the last event it saw.</p><h2 class="mono dim">How it works</h2><ol><li>The server sends heartbeats so a silent, dead link can be detected.</li><li>After a drop the client retries after 1, 2, 4, 8 seconds and so on, up to 30 s.</li><li>On reconnect the client sends Last-Event-ID. If the server kept a buffer, it replays what was missed.</li></ol></div><div><h2 class="mono dim">The dials</h2><dl><div><dt>Network outage</dt><dd>How long the connection stays down.</dd></div><div><dt>Events / sec</dt><dd>How fast events are produced while the client is away.</dd></div><div><dt>Heartbeat every</dt><dd>How often the server proves the link is alive. The client gives up after two missed beats.</dd></div><div><dt>Server replays from Last-Event-ID</dt><dd>Whether the server kept the missed events and can resend them.</dd></div></dl><h2 class="mono dim">Try this</h2><ul><li>Set the outage to 20 s: the client is back at 31 s, not 20 s, because its next retry was already scheduled.</li><li>Slow the heartbeat: dead links go unnoticed for longer.</li><li>Turn replay off: every event during the outage is lost.</li></ul></div><p class="mono dim intro-note">Simplified: the client is assumed to notice the drop immediately, backoff is capped at 30 s and there is no jitter.</p></div><h2 class="mono dim section-label">Now try it</h2><div class="lab"><div class="dials mono"><label>Network outage<!-- --> <b>20<!-- --> s</b><input type="range" min="1" max="120" step="1" value="20"/></label><label>Events / sec<!-- --> <b>2</b><input type="range" min="1" max="20" step="1" value="2"/></label><label>Heartbeat every<!-- --> <b>15<!-- --> s</b><input type="range" min="5" max="60" step="1" value="15"/></label><label class="check"><input type="checkbox" checked=""/> Server replays from Last-Event-ID</label></div><div class="readout"><div><span class="mono dim">dead link noticed after ≤</span><strong>30 s</strong></div><div><span class="mono dim">reconnect attempts (1,2,4… s)</span><strong>5</strong></div><div><span class="mono dim">back online after</span><strong>31 s</strong></div><div class="meter" aria-hidden="true"><i style="width:0%"></i></div><p class="mono ok">40 missed events replayed in order on reconnect.</p><p class="mono dim">Simplified: assumes the client notices the drop immediately; backoff capped at 30 s, no jitter.</p></div></div><p class="mono dim">From <a href="https://github.com/build-with-tayel/realtime-sse" target="_blank" rel="noreferrer">realtime-sse</a></p><nav class="pager mono"><a href="/t/realtime/lab/longpoll/">← <!-- -->Long-poll hold</a><a class="cta" href="/t/realtime/quiz/sse/">Test yourself →</a><a href="/t/realtime/lab/websockets/">WebSockets<!-- --> →</a></nav></section></main><footer class="colophon mono"><span>© <!-- -->2027<!-- --> Ahmed Tayel</span><nav aria-label="Footer"><a href="/topics/">Topics</a><a href="https://github.com/build-with-tayel" target="_blank" rel="noreferrer">GitHub ↗</a></nav></footer><div class="scrim " aria-hidden="true"></div><aside tabindex="-1" class="drawer " aria-hidden="true" role="dialog"></aside></div></div>
+  </body>
+</html>

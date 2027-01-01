@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
+    <script>
+      // Legacy hash routes redirect to the static directory URL; regular anchors stay intact.
+      (function () {
+        function migrateHashRoute() {
+          if (!location.hash.startsWith('#/')) return;
+          var destination = new URL(location.hash.slice(1), location.origin);
+          if (destination.origin !== location.origin) return;
+          var path = destination.pathname.replace(/\/+$/, '') || '/';
+          var aliases = { '/inspect': '/topics/scenarios', '/lab': '/t/realtime/lab/picker', '/ledger': '/topics' };
+          if (Object.prototype.hasOwnProperty.call(aliases, path)) path = aliases[path];
+          var query = new URLSearchParams(location.search);
+          destination.searchParams.forEach(function (value, key) { query.set(key, value); });
+          location.replace(path + (path === '/' ? '' : '/') + (query.size ? '?' + query.toString() : '') + destination.hash);
+        }
+        migrateHashRoute();
+        window.addEventListener('hashchange', migrateHashRoute);
+      })();
+    </script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3ecf7018-306e-4665-8631-f0cf5d23dd91"></script>
+    <script type="module" crossorigin src="/assets/index-BObjhvxm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-71iI66TL.css">
+      <title data-seo>Learning topics | Build with Tayel</title>
+    <meta data-seo name="description" content="Explore working systems, architectural patterns, hands-on engineering repositories, interactive labs and quizzes in the Build with Tayel learning library.">
+    <link data-seo rel="canonical" href="https://build-with-tayel.github.io/topics/">
+    <meta data-seo property="og:title" content="Learning topics | Build with Tayel">
+    <meta data-seo property="og:description" content="Explore working systems, architectural patterns, hands-on engineering repositories, interactive labs and quizzes in the Build with Tayel learning library.">
+    <meta data-seo property="og:type" content="website">
+    <meta data-seo property="og:url" content="https://build-with-tayel.github.io/topics/">
+    <meta data-seo property="og:site_name" content="Build with Tayel">
+    <meta data-seo property="og:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo property="og:image:type" content="image/png">
+    <meta data-seo property="og:image:width" content="1200">
+    <meta data-seo property="og:image:height" content="630">
+    <meta data-seo property="og:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <meta data-seo name="twitter:card" content="summary_large_image">
+    <meta data-seo name="twitter:title" content="Learning topics | Build with Tayel">
+    <meta data-seo name="twitter:description" content="Explore working systems, architectural patterns, hands-on engineering repositories, interactive labs and quizzes in the Build with Tayel learning library.">
+    <meta data-seo name="twitter:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo name="twitter:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <script data-seo type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://build-with-tayel.github.io/#organization","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","logo":"https://build-with-tayel.github.io/favicon.svg","sameAs":["https://github.com/build-with-tayel","https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"]},{"@type":"Person","@id":"https://build-with-tayel.github.io/#person","name":"Ahmed Tayel","jobTitle":"Product Engineer · Technical Lead · Solution Architect","url":"https://build-with-tayel.github.io/#about","image":"https://build-with-tayel.github.io/profile/atayel-avatar.png","sameAs":["https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"],"affiliation":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebSite","@id":"https://build-with-tayel.github.io/#website","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","inLanguage":"en","publisher":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebPage","@id":"https://build-with-tayel.github.io/topics/#webpage","name":"Learning topics","description":"Explore working systems, architectural patterns, hands-on engineering repositories, interactive labs and quizzes in the Build with Tayel learning library.","url":"https://build-with-tayel.github.io/topics/","isPartOf":{"@id":"https://build-with-tayel.github.io/#website"},"inLanguage":"en","breadcrumb":{"@id":"https://build-with-tayel.github.io/topics/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://build-with-tayel.github.io/topics/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://build-with-tayel.github.io/"},{"@type":"ListItem","position":2,"name":"Learning topics","item":"https://build-with-tayel.github.io/topics/"}]}]}</script>
+  </head>
+  <body>
+    <div id="root" data-route="/topics/"><div class="paper"><header class="masthead"><a class="mark" href="/" aria-label="Build with Tayel — Home">T<span class="mark-dot">.</span></a><nav class="mono"><a href="/topics/" aria-current="page">Topics</a><button type="button" class="quick-trigger" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="Meta+K Control+K"><span>Quick actions</span><kbd>Ctrl K</kbd></button></nav></header><main><section class="topics-directory" aria-labelledby="topics-title"><header class="topics-directory-heading"><div><p class="mono dim">Learning library</p><h1 id="topics-title">Topics</h1><p class="lede">Explore working systems, architectural patterns and hands-on experiments.</p></div><p class="topics-directory-status mono"><span>1<!-- --> <!-- -->topic<!-- --> · <!-- -->9<!-- --> <!-- -->repositories</span><span class="dim">Offline snapshot</span></p></header><ul class="topics-directory-list"><li><a class="topics-directory-link" href="/t/realtime/"><div class="topics-directory-copy"><h2>Real-time from server to client</h2><p>One order tracker, built eight ways: polling, long polling, SSE, WebSockets, SignalR, gRPC, WebTransport and a managed broker.</p></div><div class="topics-directory-counts mono"><span>9<!-- --> <!-- -->repos</span><span>9<!-- --> <!-- -->labs</span><span>3<!-- --> <!-- -->quizzes</span></div><span class="topics-directory-arrow" aria-hidden="true">↗</span></a></li></ul></section></main><footer class="colophon mono"><span>© <!-- -->2027<!-- --> Ahmed Tayel</span><nav aria-label="Footer"><a href="/topics/">Topics</a><a href="https://github.com/build-with-tayel" target="_blank" rel="noreferrer">GitHub ↗</a></nav></footer><div class="scrim " aria-hidden="true"></div><aside tabindex="-1" class="drawer " aria-hidden="true" role="dialog"></aside></div></div>
+  </body>
+</html>

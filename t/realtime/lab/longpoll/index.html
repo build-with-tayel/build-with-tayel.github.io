@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
+    <script>
+      // Legacy hash routes redirect to the static directory URL; regular anchors stay intact.
+      (function () {
+        function migrateHashRoute() {
+          if (!location.hash.startsWith('#/')) return;
+          var destination = new URL(location.hash.slice(1), location.origin);
+          if (destination.origin !== location.origin) return;
+          var path = destination.pathname.replace(/\/+$/, '') || '/';
+          var aliases = { '/inspect': '/topics/scenarios', '/lab': '/t/realtime/lab/picker', '/ledger': '/topics' };
+          if (Object.prototype.hasOwnProperty.call(aliases, path)) path = aliases[path];
+          var query = new URLSearchParams(location.search);
+          destination.searchParams.forEach(function (value, key) { query.set(key, value); });
+          location.replace(path + (path === '/' ? '' : '/') + (query.size ? '?' + query.toString() : '') + destination.hash);
+        }
+        migrateHashRoute();
+        window.addEventListener('hashchange', migrateHashRoute);
+      })();
+    </script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3ecf7018-306e-4665-8631-f0cf5d23dd91"></script>
+    <script type="module" crossorigin src="/assets/index-BObjhvxm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-71iI66TL.css">
+      <title data-seo>Long-poll hold lab | Build with Tayel</title>
+    <meta data-seo name="description" content="Change server hold time and event frequency to see how long polling affects open requests, timeouts, HTTP 204 responses and update delay.">
+    <link data-seo rel="canonical" href="https://build-with-tayel.github.io/t/realtime/lab/longpoll/">
+    <meta data-seo property="og:title" content="Long-poll hold lab | Build with Tayel">
+    <meta data-seo property="og:description" content="Change server hold time and event frequency to see how long polling affects open requests, timeouts, HTTP 204 responses and update delay.">
+    <meta data-seo property="og:type" content="article">
+    <meta data-seo property="og:url" content="https://build-with-tayel.github.io/t/realtime/lab/longpoll/">
+    <meta data-seo property="og:site_name" content="Build with Tayel">
+    <meta data-seo property="og:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo property="og:image:type" content="image/png">
+    <meta data-seo property="og:image:width" content="1200">
+    <meta data-seo property="og:image:height" content="630">
+    <meta data-seo property="og:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <meta data-seo name="twitter:card" content="summary_large_image">
+    <meta data-seo name="twitter:title" content="Long-poll hold lab | Build with Tayel">
+    <meta data-seo name="twitter:description" content="Change server hold time and event frequency to see how long polling affects open requests, timeouts, HTTP 204 responses and update delay.">
+    <meta data-seo name="twitter:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo name="twitter:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <script data-seo type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://build-with-tayel.github.io/#organization","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","logo":"https://build-with-tayel.github.io/favicon.svg","sameAs":["https://github.com/build-with-tayel","https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"]},{"@type":"Person","@id":"https://build-with-tayel.github.io/#person","name":"Ahmed Tayel","jobTitle":"Product Engineer · Technical Lead · Solution Architect","url":"https://build-with-tayel.github.io/#about","image":"https://build-with-tayel.github.io/profile/atayel-avatar.png","sameAs":["https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"],"affiliation":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebSite","@id":"https://build-with-tayel.github.io/#website","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","inLanguage":"en","publisher":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebPage","@id":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/#webpage","name":"Long-poll hold lab","description":"Change server hold time and event frequency to see how long polling affects open requests, timeouts, HTTP 204 responses and update delay.","url":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/","isPartOf":{"@id":"https://build-with-tayel.github.io/#website"},"inLanguage":"en","mainEntity":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/#resource"},"breadcrumb":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/#breadcrumb"}},{"@id":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/#resource","name":"Long-poll hold lab","description":"Change server hold time and event frequency to see how long polling affects open requests, timeouts, HTTP 204 responses and update delay.","url":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/","inLanguage":"en","author":{"@id":"https://build-with-tayel.github.io/#person"},"publisher":{"@id":"https://build-with-tayel.github.io/#organization"},"mainEntityOfPage":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/#webpage"},"@type":"LearningResource","learningResourceType":"Interactive lab","isPartOf":{"@id":"https://build-with-tayel.github.io/t/realtime/#resource"}},{"@type":"BreadcrumbList","@id":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://build-with-tayel.github.io/"},{"@type":"ListItem","position":2,"name":"Topics","item":"https://build-with-tayel.github.io/topics/"},{"@type":"ListItem","position":3,"name":"Real-time from server to client","item":"https://build-with-tayel.github.io/t/realtime/"},{"@type":"ListItem","position":4,"name":"Long-poll hold lab","item":"https://build-with-tayel.github.io/t/realtime/lab/longpoll/"}]}]}</script>
+  </head>
+  <body>
+    <div id="root" data-route="/t/realtime/lab/longpoll/"><div class="paper"><header class="masthead"><a class="mark" href="/" aria-label="Build with Tayel — Home">T<span class="mark-dot">.</span></a><nav class="mono"><a href="/topics/">Topics</a><button type="button" class="quick-trigger" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="Meta+K Control+K"><span>Quick actions</span><kbd>Ctrl K</kbd></button></nav></header><main><section class="section"><p class="mono dim"><a href="/topics/">Topics</a> / <a href="/t/realtime/">realtime</a> / lab <!-- -->03</p><h1 class="page-heading">Long-poll hold</h1><p class="lede">How hold time and event rate decide how many requests end in a 204.</p><div class="intro"><div><h2 class="mono dim">What this shows</h2><p class="intro-what">Long polling asks once and waits. The server keeps the request open until the order changes or the hold time runs out, then the client asks again. Updates arrive quickly without a fixed polling timer.</p><h2 class="mono dim">How it works</h2><ol><li>The client sends a request and the server parks it.</li><li>If the order changes, the server answers straight away with the data (200).</li><li>If nothing happens before the hold time, the server answers empty (204) and the client asks again.</li><li>Either way the client sends the next request immediately.</li></ol></div><div><h2 class="mono dim">The dials</h2><dl><div><dt>Server hold time</dt><dd>How long the server keeps an idle request open before it gives up.</dd></div><div><dt>Events / client / min</dt><dd>How often each client&#x27;s order really changes.</dd></div><div><dt>Clients</dt><dd>How many clients hold a request at once.</dd></div></dl><h2 class="mono dim">Try this</h2><ul><li>Raise events per minute: fewer timeouts, but more requests, since every event ends one.</li><li>Lower events per minute with a long hold: requests become rare, but proxies may cut very long requests.</li><li>Shorten the hold time: most requests end in a 204 and the load looks like short polling.</li></ul></div></div><h2 class="mono dim section-label">Now try it</h2><div class="lab"><div class="dials mono"><label>Server hold time<!-- --> <b>25<!-- --> s</b><input type="range" min="1" max="60" step="1" value="25"/></label><label>Events / client / min<!-- --> <b>2</b><input type="range" min="1" max="60" step="1" value="2"/></label><label>Clients<!-- --> <b>1,000</b><input type="range" min="10" max="20000" step="10" value="1000"/></label></div><div class="readout"><div><span class="mono dim">avg request lifetime</span><strong>17.0 s</strong></div><div><span class="mono dim">requests handled</span><strong>59/s</strong></div><div class="meter" aria-hidden="true"><i style="width:43%"></i></div><p class="mono">43<!-- -->% of requests end in a timeout (204) rather than data.</p><p class="mono dim">Busy streams make long polling behave like short polling with no wait; quiet ones cost one request per hold.</p></div></div><p class="mono dim">From <a href="https://github.com/build-with-tayel/realtime-long-polling" target="_blank" rel="noreferrer">realtime-long-polling</a></p><nav class="pager mono"><a href="/t/realtime/lab/polling/">← <!-- -->Short polling</a><a class="cta" href="/t/realtime/quiz/longpoll/">Test yourself →</a><a href="/t/realtime/lab/sse/">SSE reconnect<!-- --> →</a></nav></section></main><footer class="colophon mono"><span>© <!-- -->2027<!-- --> Ahmed Tayel</span><nav aria-label="Footer"><a href="/topics/">Topics</a><a href="https://github.com/build-with-tayel" target="_blank" rel="noreferrer">GitHub ↗</a></nav></footer><div class="scrim " aria-hidden="true"></div><aside tabindex="-1" class="drawer " aria-hidden="true" role="dialog"></aside></div></div>
+  </body>
+</html>

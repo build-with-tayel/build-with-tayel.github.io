@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://build-with-tayel.github.io/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/topics/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/topics/scenarios/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/compare/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/picker/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/polling/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/longpoll/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/sse/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/websockets/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/signalr/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/grpc/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/webtransport/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/lab/pubsub/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/quiz/polling/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/quiz/longpoll/</loc></url>
+  <url><loc>https://build-with-tayel.github.io/t/realtime/quiz/sse/</loc></url>
+</urlset>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
+    <script>
+      // Legacy hash routes redirect to the static directory URL; regular anchors stay intact.
+      (function () {
+        function migrateHashRoute() {
+          if (!location.hash.startsWith('#/')) return;
+          var destination = new URL(location.hash.slice(1), location.origin);
+          if (destination.origin !== location.origin) return;
+          var path = destination.pathname.replace(/\/+$/, '') || '/';
+          var aliases = { '/inspect': '/topics/scenarios', '/lab': '/t/realtime/lab/picker', '/ledger': '/topics' };
+          if (Object.prototype.hasOwnProperty.call(aliases, path)) path = aliases[path];
+          var query = new URLSearchParams(location.search);
+          destination.searchParams.forEach(function (value, key) { query.set(key, value); });
+          location.replace(path + (path === '/' ? '' : '/') + (query.size ? '?' + query.toString() : '') + destination.hash);
+        }
+        migrateHashRoute();
+        window.addEventListener('hashchange', migrateHashRoute);
+      })();
+    </script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3ecf7018-306e-4665-8631-f0cf5d23dd91"></script>
+    <script type="module" crossorigin src="/assets/index-BObjhvxm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-71iI66TL.css">
+      <title data-seo>WebTransport lab | Build with Tayel</title>
+    <meta data-seo name="description" content="Compare head-of-line blocking on a single stream with separate QUIC streams as packet loss changes in a WebTransport simulation.">
+    <link data-seo rel="canonical" href="https://build-with-tayel.github.io/t/realtime/lab/webtransport/">
+    <meta data-seo property="og:title" content="WebTransport lab | Build with Tayel">
+    <meta data-seo property="og:description" content="Compare head-of-line blocking on a single stream with separate QUIC streams as packet loss changes in a WebTransport simulation.">
+    <meta data-seo property="og:type" content="article">
+    <meta data-seo property="og:url" content="https://build-with-tayel.github.io/t/realtime/lab/webtransport/">
+    <meta data-seo property="og:site_name" content="Build with Tayel">
+    <meta data-seo property="og:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo property="og:image:type" content="image/png">
+    <meta data-seo property="og:image:width" content="1200">
+    <meta data-seo property="og:image:height" content="630">
+    <meta data-seo property="og:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <meta data-seo name="twitter:card" content="summary_large_image">
+    <meta data-seo name="twitter:title" content="WebTransport lab | Build with Tayel">
+    <meta data-seo name="twitter:description" content="Compare head-of-line blocking on a single stream with separate QUIC streams as packet loss changes in a WebTransport simulation.">
+    <meta data-seo name="twitter:image" content="https://build-with-tayel.github.io/og-image.png">
+    <meta data-seo name="twitter:image:alt" content="Build with Tayel — Build a little. Learn a lot.">
+    <script data-seo type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://build-with-tayel.github.io/#organization","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","logo":"https://build-with-tayel.github.io/favicon.svg","sameAs":["https://github.com/build-with-tayel","https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"]},{"@type":"Person","@id":"https://build-with-tayel.github.io/#person","name":"Ahmed Tayel","jobTitle":"Product Engineer · Technical Lead · Solution Architect","url":"https://build-with-tayel.github.io/#about","image":"https://build-with-tayel.github.io/profile/atayel-avatar.png","sameAs":["https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"],"affiliation":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebSite","@id":"https://build-with-tayel.github.io/#website","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","inLanguage":"en","publisher":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebPage","@id":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/#webpage","name":"WebTransport lab","description":"Compare head-of-line blocking on a single stream with separate QUIC streams as packet loss changes in a WebTransport simulation.","url":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/","isPartOf":{"@id":"https://build-with-tayel.github.io/#website"},"inLanguage":"en","mainEntity":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/#resource"},"breadcrumb":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/#breadcrumb"}},{"@id":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/#resource","name":"WebTransport lab","description":"Compare head-of-line blocking on a single stream with separate QUIC streams as packet loss changes in a WebTransport simulation.","url":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/","inLanguage":"en","author":{"@id":"https://build-with-tayel.github.io/#person"},"publisher":{"@id":"https://build-with-tayel.github.io/#organization"},"mainEntityOfPage":{"@id":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/#webpage"},"@type":"LearningResource","learningResourceType":"Interactive lab","isPartOf":{"@id":"https://build-with-tayel.github.io/t/realtime/#resource"}},{"@type":"BreadcrumbList","@id":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://build-with-tayel.github.io/"},{"@type":"ListItem","position":2,"name":"Topics","item":"https://build-with-tayel.github.io/topics/"},{"@type":"ListItem","position":3,"name":"Real-time from server to client","item":"https://build-with-tayel.github.io/t/realtime/"},{"@type":"ListItem","position":4,"name":"WebTransport lab","item":"https://build-with-tayel.github.io/t/realtime/lab/webtransport/"}]}]}</script>
+  </head>
+  <body>
+    <div id="root" data-route="/t/realtime/lab/webtransport/"><div class="paper"><header class="masthead"><a class="mark" href="/" aria-label="Build with Tayel — Home">T<span class="mark-dot">.</span></a><nav class="mono"><a href="/topics/">Topics</a><button type="button" class="quick-trigger" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="Meta+K Control+K"><span>Quick actions</span><kbd>Ctrl K</kbd></button></nav></header><main><section class="section"><p class="mono dim"><a href="/topics/">Topics</a> / <a href="/t/realtime/">realtime</a> / lab <!-- -->08</p><h1 class="page-heading">WebTransport</h1><p class="lede">Head-of-line blocking on one stream versus QUIC streams.</p><div class="intro"><div><h2 class="mono dim">What this shows</h2><p class="intro-what">WebTransport runs over HTTP/3 and QUIC. Its streams are independent, so a lost packet delays only its own stream. On one ordered stream, a lost packet holds up everything queued behind it.</p><h2 class="mono dim">How it works</h2><ol><li>Packets are lost at the rate you set.</li><li>On one ordered stream, every message behind a lost packet waits for the resend, about one round trip.</li><li>With independent streams, only the messages on the affected stream wait.</li></ol></div><div><h2 class="mono dim">The dials</h2><dl><div><dt>Packet loss</dt><dd>The share of packets that never arrive and must be resent.</dd></div><div><dt>Independent streams</dt><dd>How many separate streams the traffic is split across.</dd></div><div><dt>Round-trip time</dt><dd>How long a resend takes.</dd></div><div><dt>Packets in flight</dt><dd>How much is queued at once. More in flight means more is exposed to a loss.</dd></div></dl><h2 class="mono dim">Try this</h2><ul><li>Raise loss to 5%: the single stream stalls most messages, while QUIC stalls fewer.</li><li>Set streams to 1: the two models become the same.</li><li>Raise streams to 32: each stream carries almost nothing at once, so stalls shrink to the raw loss rate.</li></ul></div><p class="mono dim intro-note">A simplified model. WebTransport in Kestrel is still experimental.</p></div><h2 class="mono dim section-label">Now try it</h2><div class="lab"><div class="dials mono"><label>Packet loss<!-- --> <b>2<!-- -->%</b><input type="range" min="0" max="10" step="1" value="2"/></label><label>Independent streams<!-- --> <b>8</b><input type="range" min="1" max="32" step="1" value="8"/></label><label>Round-trip time<!-- --> <b>80<!-- --> ms</b><input type="range" min="10" max="400" step="10" value="80"/></label><label>Packets in flight<!-- --> <b>16</b><input type="range" min="2" max="64" step="1" value="16"/></label></div><div class="readout"><div><span class="mono dim">one ordered stream · messages stalled</span><strong>28%</strong></div><div><span class="mono dim">QUIC streams · messages stalled</span><strong>4%</strong></div><div><span class="mono dim">avg added delay</span><strong>22 → 3 ms</strong></div><div class="meter" aria-hidden="true"><i style="width:28%"></i></div><p class="mono dim">Simplified: a lost packet stalls everything queued behind it on one ordered stream, but only its own stream on QUIC; one retransmit costs about one RTT. WebTransport in Kestrel is still experimental.</p></div></div><p class="mono dim">From <a href="https://github.com/build-with-tayel/realtime-web-transport" target="_blank" rel="noreferrer">realtime-web-transport</a></p><nav class="pager mono"><a href="/t/realtime/lab/grpc/">← <!-- -->gRPC streams</a><a href="/t/realtime/lab/pubsub/">Managed pub/sub<!-- --> →</a></nav></section></main><footer class="colophon mono"><span>© <!-- -->2027<!-- --> Ahmed Tayel</span><nav aria-label="Footer"><a href="/topics/">Topics</a><a href="https://github.com/build-with-tayel" target="_blank" rel="noreferrer">GitHub ↗</a></nav></footer><div class="scrim " aria-hidden="true"></div><aside tabindex="-1" class="drawer " aria-hidden="true" role="dialog"></aside></div></div>
+  </body>
+</html>
