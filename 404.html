@@ -22,14 +22,23 @@
           if (Object.prototype.hasOwnProperty.call(aliases, path)) path = aliases[path];
           var query = new URLSearchParams(location.search);
           destination.searchParams.forEach(function (value, key) { query.set(key, value); });
+          // Keep the external origin when an old shared URL redirects through the home page.
+          try {
+            if (document.referrer && navigator.doNotTrack !== '1') {
+              var referrer = new URL(document.referrer);
+              if (referrer.origin !== location.origin && /^https?:$/.test(referrer.protocol)) {
+                sessionStorage.setItem('tayel-legacy-referrer:v1', JSON.stringify({ origin: referrer.origin, at: Date.now() }));
+              }
+            }
+          } catch (_) { /* Storage is optional. */ }
           location.replace(path + (path === '/' ? '' : '/') + (query.size ? '?' + query.toString() : '') + destination.hash);
         }
         migrateHashRoute();
         window.addEventListener('hashchange', migrateHashRoute);
       })();
     </script>
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="3ecf7018-306e-4665-8631-f0cf5d23dd91"></script>
-    <script type="module" crossorigin src="/assets/index-BObjhvxm.js"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3ecf7018-306e-4665-8631-f0cf5d23dd91" data-auto-pageview="false" data-domains="build-with-tayel.github.io" data-do-not-track="true"></script>
+    <script type="module" crossorigin src="/assets/index-Cf1xvvGR.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-71iI66TL.css">
       <title data-seo>Page not found | Build with Tayel</title>
     <meta data-seo name="description" content="This page could not be found. Explore the Build with Tayel learning library.">
@@ -53,6 +62,6 @@
     <script data-seo type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://build-with-tayel.github.io/#organization","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","logo":"https://build-with-tayel.github.io/favicon.svg","sameAs":["https://github.com/build-with-tayel","https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"]},{"@type":"Person","@id":"https://build-with-tayel.github.io/#person","name":"Ahmed Tayel","jobTitle":"Product Engineer · Technical Lead · Solution Architect","url":"https://build-with-tayel.github.io/#about","image":"https://build-with-tayel.github.io/profile/atayel-avatar.png","sameAs":["https://github.com/atayel","https://www.linkedin.com/in/ahmedsayedtayel/","https://www.youtube.com/@ahmed-tayel","https://www.patreon.com/c/AhmedTayel","https://topmate.io/ahmedtayel?utm_source=github&utm_campaign=ahmedtayel"],"affiliation":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebSite","@id":"https://build-with-tayel.github.io/#website","name":"Build with Tayel","url":"https://build-with-tayel.github.io/","inLanguage":"en","publisher":{"@id":"https://build-with-tayel.github.io/#organization"}},{"@type":"WebPage","@id":"https://build-with-tayel.github.io/404.html#webpage","name":"Page not found","description":"This page could not be found. Explore the Build with Tayel learning library.","url":"https://build-with-tayel.github.io/404.html","isPartOf":{"@id":"https://build-with-tayel.github.io/#website"},"inLanguage":"en"}]}</script>
   </head>
   <body>
-    <div id="root" data-route="/404.html"><div class="paper"><header class="masthead"><a class="mark" href="/" aria-label="Build with Tayel — Home">T<span class="mark-dot">.</span></a><nav class="mono"><a href="/topics/">Topics</a><button type="button" class="quick-trigger" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="Meta+K Control+K"><span>Quick actions</span><kbd>Ctrl K</kbd></button></nav></header><main><section class="section"><h1 class="h1-sm">Page not found</h1><p>Explore the <a href="/topics/">learning library</a> or <a href="/">return home</a>.</p></section></main><footer class="colophon mono"><span>© <!-- -->2027<!-- --> Ahmed Tayel</span><nav aria-label="Footer"><a href="/topics/">Topics</a><a href="https://github.com/build-with-tayel" target="_blank" rel="noreferrer">GitHub ↗</a></nav></footer><div class="scrim " aria-hidden="true"></div><aside tabindex="-1" class="drawer " aria-hidden="true" role="dialog"></aside></div></div>
+    <div id="root" data-route="/404.html"><div class="paper"><header class="masthead" data-track-area="header"><a class="mark" href="/" aria-label="Build with Tayel — Home">T<span class="mark-dot">.</span></a><nav class="mono"><a href="/topics/">Topics</a><button type="button" class="quick-trigger" aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="Meta+K Control+K"><span>Quick actions</span><kbd>Ctrl K</kbd></button></nav></header><main><section class="section"><h1 class="h1-sm">Page not found</h1><p>Explore the <a href="/topics/">learning library</a> or <a href="/">return home</a>.</p></section></main><footer class="colophon mono" data-track-area="footer"><span>© <!-- -->2027<!-- --> Ahmed Tayel</span><nav aria-label="Footer"><a href="/topics/">Topics</a><a href="https://github.com/build-with-tayel" target="_blank" rel="noreferrer">GitHub ↗</a></nav></footer><div class="scrim " aria-hidden="true"></div><aside tabindex="-1" class="drawer " aria-hidden="true" role="dialog" data-track-area="repository_drawer"></aside></div></div>
   </body>
 </html>
